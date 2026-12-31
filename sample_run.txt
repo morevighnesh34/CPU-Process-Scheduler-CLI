@@ -1,176 +1,802 @@
-Sample processes loaded successfully (5 processes).
+﻿Sample processes loaded (5 processes).
 
-===============================================
-             CPU PROCESS SCHEDULER
-===============================================
-1. Add Process
-2. Display All Processes
-3. Search Process by ID
-4. Sort Processes by Arrival Time
-5. Run FCFS Scheduling
-6. Run Priority Scheduling (Non-preemptive)
-7. Run Round Robin Scheduling
-8. Compare All Scheduling Algorithms
-9. Reset to Sample Processes
-0. Exit
------------------------------------------------
-Enter choice: PID    NAME           ARRIVAL    BURST      PRIORITY  
-----------------------------------------------------------
-1      Editor         0          5          2         
-2      Browser        1          3          1         
-3      Compiler       2          8          4         
-4      Music          3          6          3         
-5      Terminal       4          2          1         
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 0 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): ┌────────┬────────────────┬──────────┬──────────┬──────────┐
+│ PID    │ NAME           │ ARRIVAL  │ BURST    │ PRIORITY │
+├────────┼────────────────┼──────────┼──────────┼──────────┤
+│ P1     │ Editor         │        0 │        5 │        2 │
+│ P2     │ Browser        │        1 │        3 │        1 │
+│ P3     │ Compiler       │        2 │        8 │        4 │
+│ P4     │ Music          │        3 │        6 │        3 │
+│ P5     │ Terminal       │        4 │        2 │        1 │
+└────────┴────────────────┴──────────┴──────────┴──────────┘
+  BST height: 5 | In-order PIDs: [P1, P2, P3, P4, P5]
 
-===============================================
-             CPU PROCESS SCHEDULER
-===============================================
-1. Add Process
-2. Display All Processes
-3. Search Process by ID
-4. Sort Processes by Arrival Time
-5. Run FCFS Scheduling
-6. Run Priority Scheduling (Non-preemptive)
-7. Run Round Robin Scheduling
-8. Compare All Scheduling Algorithms
-9. Reset to Sample Processes
-0. Exit
------------------------------------------------
-Enter choice: 
-========== FIRST COME FIRST SERVED (FCFS) ==========
-PID    NAME       START    BURST    COMPLETION   WAITING    TURNAROUND
-------------------------------------------------------------------------
-1      Editor     0        5        5            0          5         
-2      Browser    5        3        8            4          7         
-3      Compiler   8        8        16           6          14        
-4      Music      16       6        22           13         19        
-5      Terminal   22       2        24           18         20        
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 0 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Enter unique process ID: Enter process name: Enter arrival time: Enter burst time: Enter priority (1 = highest): Process P6 (Backup) added successfully.
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 6   | Undo stack: 1 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Enter process ID to update: Updating P6 (Backup) — press Enter to keep current value:
+  Name [Backup]:   Arrival [5]:   Burst [4]:   Priority [2]: Process P6 updated.
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 6   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Enter process ID to search: 
+┌──────────────────────┬────────────┬─────────────┐
+│ SEARCH ALGORITHM     │ COMPLEXITY │ COMPARISONS │
+├──────────────────────┼────────────┼─────────────┤
+│ Linear Search        │ O(n)       │           6 │
+│ BST Search (PID)     │ O(log n)*  │           6 │
+└──────────────────────┴────────────┴─────────────┘
+  * O(log n) average; O(n) worst-case if keys arrive strictly sorted.
+Found: P6 | Name: Backup | Arrival: 6 | Burst: 5 | Priority: 1
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 6   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Enter process ID to delete: Deleted P6 (Backup).
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 3 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Undid: Delete Process (P6 - Backup). Restored 6 processes.
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 6   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Undid: Update Process (P6 - Backup). Restored 6 processes.
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 6   | Undo stack: 1 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Undid: Add Process (P6 - Backup). Restored 5 processes.
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 0 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+Sort by:  1. Arrival Time   2. Burst Time   3. Priority
+Select sort key (1-3): 
+┌──────────────────────┬────────────┬─────────────┐
+│ SORT ALGORITHM       │ COMPLEXITY │ COMPARISONS │
+├──────────────────────┼────────────┼─────────────┤
+│ Merge Sort (applied) │ O(n log n) │           8 │
+│ Bubble Sort          │ O(n^2)     │          10 │
+└──────────────────────┴────────────┴─────────────┘
+Processes sorted by Burst Time (tie-break: PID):
+┌────────┬────────────────┬──────────┬──────────┬──────────┐
+│ PID    │ NAME           │ ARRIVAL  │ BURST    │ PRIORITY │
+├────────┼────────────────┼──────────┼──────────┼──────────┤
+│ P5     │ Terminal       │        4 │        2 │        1 │
+│ P2     │ Browser        │        1 │        3 │        1 │
+│ P1     │ Editor         │        0 │        5 │        2 │
+│ P4     │ Music          │        3 │        6 │        3 │
+│ P3     │ Compiler       │        2 │        8 │        4 │
+└────────┴────────────────┴──────────┴──────────┴──────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 1 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Sample processes loaded (5 processes).
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Ready-Queue Trace mode is now: ON
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: ON    18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+[TRACE] FCFS (FIFO ArrayDeque):
+  t=0   Ready=[P1] -> dispatch P1
+  t=5   Ready=[P2, P3, P4, P5] -> dispatch P2
+  t=8   Ready=[P3, P4, P5] -> dispatch P3
+  t=16  Ready=[P4, P5] -> dispatch P4
+  t=22  Ready=[P5] -> dispatch P5
+
+══ FIRST COME FIRST SERVED (FCFS) ══
+┌────────┬──────────────┬───────┬───────┬──────┬──────┬──────┬────────┐
+│ PID    │ NAME         │ START │ BURST │ DONE │ WAIT │ TAT  │ RESP   │
+├────────┼──────────────┼───────┼───────┼──────┼──────┼──────┼────────┤
+│ P1     │ Editor       │     0 │     5 │    5 │    0 │    5 │      0 │
+│ P2     │ Browser      │     5 │     3 │    8 │    4 │    7 │      4 │
+│ P3     │ Compiler     │     8 │     8 │   16 │    6 │   14 │      6 │
+│ P4     │ Music        │    16 │     6 │   22 │   13 │   19 │     13 │
+│ P5     │ Terminal     │    22 │     2 │   24 │   18 │   20 │     18 │
+└────────┴──────────────┴───────┴───────┴──────┴──────┴──────┴────────┘
 
 GANTT CHART:
-| P1    | P2    | P3    | P4    | P5    |
-0       5       8       16       22       24
+┌──────┬──────┬──────┬──────┬──────┐
+│  P1  │  P2  │  P3  │  P4  │  P5  │
+└──────┴──────┴──────┴──────┴──────┘
+0      5      8     16     22     24
 
-Average Waiting Time    : 8.20
-Average Turnaround Time : 13.00
-CPU Utilization         : 100.00%
+  Average Waiting Time    : 8.20
+  Average Turnaround Time : 13.00
+  Average Response Time   : 8.20
+  CPU Utilization         : 100.00%
+  Throughput              : 0.2083 processes/unit time
 
-===============================================
-             CPU PROCESS SCHEDULER
-===============================================
-1. Add Process
-2. Display All Processes
-3. Search Process by ID
-4. Sort Processes by Arrival Time
-5. Run FCFS Scheduling
-6. Run Priority Scheduling (Non-preemptive)
-7. Run Round Robin Scheduling
-8. Compare All Scheduling Algorithms
-9. Reset to Sample Processes
-0. Exit
------------------------------------------------
-Enter choice: 
-========== NON-PREEMPTIVE PRIORITY SCHEDULING ==========
-PID    NAME       START    BURST    COMPLETION   WAITING    TURNAROUND
-------------------------------------------------------------------------
-1      Editor     0        5        5            0          5         
-2      Browser    5        3        8            4          7         
-5      Terminal   8        2        10           4          6         
-4      Music      10       6        16           7          13        
-3      Compiler   16       8        24           14         22        
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: ON    18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Enter time quantum: 
+[TRACE] Round Robin (CircularQueue, Quantum=2):
+  t=0   CircularQ=[P1] -> run P1 for 2 (rem=3)
+  t=2   CircularQ=[P2, P3, P1] -> run P2 for 2 (rem=1)
+  t=4   CircularQ=[P3, P1, P4, P5, P2] -> run P3 for 2 (rem=6)
+  t=6   CircularQ=[P1, P4, P5, P2, P3] -> run P1 for 2 (rem=1)
+  t=8   CircularQ=[P4, P5, P2, P3, P1] -> run P4 for 2 (rem=4)
+  t=10  CircularQ=[P5, P2, P3, P1, P4] -> run P5 for 2 (rem=0)
+  t=12  CircularQ=[P2, P3, P1, P4] -> run P2 for 1 (rem=0)
+  t=13  CircularQ=[P3, P1, P4] -> run P3 for 2 (rem=4)
+  t=15  CircularQ=[P1, P4, P3] -> run P1 for 1 (rem=0)
+  t=16  CircularQ=[P4, P3] -> run P4 for 2 (rem=2)
+  t=18  CircularQ=[P3, P4] -> run P3 for 2 (rem=2)
+  t=20  CircularQ=[P4, P3] -> run P4 for 2 (rem=0)
+  t=22  CircularQ=[P3] -> run P3 for 2 (rem=0)
 
-GANTT CHART:
-| P1    | P2    | P5    | P4    | P3    |
-0       5       8       10       16       24
-
-Average Waiting Time    : 5.80
-Average Turnaround Time : 10.60
-CPU Utilization         : 100.00%
-
-===============================================
-             CPU PROCESS SCHEDULER
-===============================================
-1. Add Process
-2. Display All Processes
-3. Search Process by ID
-4. Sort Processes by Arrival Time
-5. Run FCFS Scheduling
-6. Run Priority Scheduling (Non-preemptive)
-7. Run Round Robin Scheduling
-8. Compare All Scheduling Algorithms
-9. Reset to Sample Processes
-0. Exit
------------------------------------------------
-Enter choice: Enter time quantum: 
-========== ROUND ROBIN (Quantum = 2) ==========
-PID    NAME       START    BURST    COMPLETION   WAITING    TURNAROUND
-------------------------------------------------------------------------
-1      Editor     0        5        16           11         16        
-2      Browser    2        3        13           9          12        
-3      Compiler   4        8        24           14         22        
-4      Music      8        6        22           13         19        
-5      Terminal   10       2        12           6          8         
+══ ROUND ROBIN (Quantum = 2) ══
+┌────────┬──────────────┬───────┬───────┬──────┬──────┬──────┬────────┐
+│ PID    │ NAME         │ START │ BURST │ DONE │ WAIT │ TAT  │ RESP   │
+├────────┼──────────────┼───────┼───────┼──────┼──────┼──────┼────────┤
+│ P1     │ Editor       │     0 │     5 │   16 │   11 │   16 │      0 │
+│ P2     │ Browser      │     2 │     3 │   13 │    9 │   12 │      1 │
+│ P3     │ Compiler     │     4 │     8 │   24 │   14 │   22 │      2 │
+│ P4     │ Music        │     8 │     6 │   22 │   13 │   19 │      5 │
+│ P5     │ Terminal     │    10 │     2 │   12 │    6 │    8 │      6 │
+└────────┴──────────────┴───────┴───────┴──────┴──────┴──────┴────────┘
 
 GANTT CHART:
-| P1    | P2    | P3    | P1    | P4    | P5    | P2    | P3    | P1    | P4    | P3    | P4    | P3    |
-0       2       4       6       8       10       12       13       15       16       18       20       22       24
+┌──────┬──────┬──────┬──────┬──────┬──────┬──────┬──────┬──────┬──────┬──────┬──────┬──────┐
+│  P1  │  P2  │  P3  │  P1  │  P4  │  P5  │  P2  │  P3  │  P1  │  P4  │  P3  │  P4  │  P3  │
+└──────┴──────┴──────┴──────┴──────┴──────┴──────┴──────┴──────┴──────┴──────┴──────┴──────┘
+0      2      4      6      8     10     12     13     15     16     18     20     22     24
 
-Average Waiting Time    : 10.60
-Average Turnaround Time : 15.40
-CPU Utilization         : 100.00%
+  Average Waiting Time    : 10.60
+  Average Turnaround Time : 15.40
+  Average Response Time   : 2.80
+  CPU Utilization         : 100.00%
+  Throughput              : 0.2083 processes/unit time
 
-===============================================
-             CPU PROCESS SCHEDULER
-===============================================
-1. Add Process
-2. Display All Processes
-3. Search Process by ID
-4. Sort Processes by Arrival Time
-5. Run FCFS Scheduling
-6. Run Priority Scheduling (Non-preemptive)
-7. Run Round Robin Scheduling
-8. Compare All Scheduling Algorithms
-9. Reset to Sample Processes
-0. Exit
------------------------------------------------
-Enter choice: 
-COMPARISON (Round Robin quantum = 2)
-ALGORITHM                    AVG WAITING TIME     AVG TURNAROUND TIME   
------------------------------------------------------------------------
-FCFS                         8.20                 13.00                 
-Priority                     5.80                 10.60                 
-Round Robin                  10.60                15.40                 
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: ON    18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Ready-Queue Trace mode is now: OFF
 
-===============================================
-             CPU PROCESS SCHEDULER
-===============================================
-1. Add Process
-2. Display All Processes
-3. Search Process by ID
-4. Sort Processes by Arrival Time
-5. Run FCFS Scheduling
-6. Run Priority Scheduling (Non-preemptive)
-7. Run Round Robin Scheduling
-8. Compare All Scheduling Algorithms
-9. Reset to Sample Processes
-0. Exit
------------------------------------------------
-Enter choice: Enter process ID to search: Process found:
-PID: 3 | Name: Compiler | Arrival: 2 | Burst: 8 | Priority: 4
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+══ SHORTEST JOB FIRST (NON-PREEMPTIVE) ══
+┌────────┬──────────────┬───────┬───────┬──────┬──────┬──────┬────────┐
+│ PID    │ NAME         │ START │ BURST │ DONE │ WAIT │ TAT  │ RESP   │
+├────────┼──────────────┼───────┼───────┼──────┼──────┼──────┼────────┤
+│ P1     │ Editor       │     0 │     5 │    5 │    0 │    5 │      0 │
+│ P5     │ Terminal     │     5 │     2 │    7 │    1 │    3 │      1 │
+│ P2     │ Browser      │     7 │     3 │   10 │    6 │    9 │      6 │
+│ P4     │ Music        │    10 │     6 │   16 │    7 │   13 │      7 │
+│ P3     │ Compiler     │    16 │     8 │   24 │   14 │   22 │     14 │
+└────────┴──────────────┴───────┴───────┴──────┴──────┴──────┴────────┘
 
-===============================================
-             CPU PROCESS SCHEDULER
-===============================================
-1. Add Process
-2. Display All Processes
-3. Search Process by ID
-4. Sort Processes by Arrival Time
-5. Run FCFS Scheduling
-6. Run Priority Scheduling (Non-preemptive)
-7. Run Round Robin Scheduling
-8. Compare All Scheduling Algorithms
-9. Reset to Sample Processes
-0. Exit
------------------------------------------------
-Enter choice: 
+GANTT CHART:
+┌──────┬──────┬──────┬──────┬──────┐
+│  P1  │  P5  │  P2  │  P4  │  P3  │
+└──────┴──────┴──────┴──────┴──────┘
+0      5      7     10     16     24
+
+  Average Waiting Time    : 5.60
+  Average Turnaround Time : 10.40
+  Average Response Time   : 5.60
+  CPU Utilization         : 100.00%
+  Throughput              : 0.2083 processes/unit time
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+══ SHORTEST REMAINING TIME FIRST (SRTF) ══
+┌────────┬──────────────┬───────┬───────┬──────┬──────┬──────┬────────┐
+│ PID    │ NAME         │ START │ BURST │ DONE │ WAIT │ TAT  │ RESP   │
+├────────┼──────────────┼───────┼───────┼──────┼──────┼──────┼────────┤
+│ P1     │ Editor       │     0 │     5 │   10 │    5 │   10 │      0 │
+│ P2     │ Browser      │     1 │     3 │    4 │    0 │    3 │      0 │
+│ P3     │ Compiler     │    16 │     8 │   24 │   14 │   22 │     14 │
+│ P4     │ Music        │    10 │     6 │   16 │    7 │   13 │      7 │
+│ P5     │ Terminal     │     4 │     2 │    6 │    0 │    2 │      0 │
+└────────┴──────────────┴───────┴───────┴──────┴──────┴──────┴────────┘
+
+GANTT CHART:
+┌──────┬──────┬──────┬──────┬──────┬──────┐
+│  P1  │  P2  │  P5  │  P1  │  P4  │  P3  │
+└──────┴──────┴──────┴──────┴──────┴──────┘
+0      1      4      6     10     16     24
+
+  Average Waiting Time    : 5.20
+  Average Turnaround Time : 10.00
+  Average Response Time   : 4.20
+  CPU Utilization         : 100.00%
+  Throughput              : 0.2083 processes/unit time
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+══ PRIORITY SCHEDULING (NON-PREEMPTIVE) ══
+┌────────┬──────────────┬───────┬───────┬──────┬──────┬──────┬────────┐
+│ PID    │ NAME         │ START │ BURST │ DONE │ WAIT │ TAT  │ RESP   │
+├────────┼──────────────┼───────┼───────┼──────┼──────┼──────┼────────┤
+│ P1     │ Editor       │     0 │     5 │    5 │    0 │    5 │      0 │
+│ P2     │ Browser      │     5 │     3 │    8 │    4 │    7 │      4 │
+│ P5     │ Terminal     │     8 │     2 │   10 │    4 │    6 │      4 │
+│ P4     │ Music        │    10 │     6 │   16 │    7 │   13 │      7 │
+│ P3     │ Compiler     │    16 │     8 │   24 │   14 │   22 │     14 │
+└────────┴──────────────┴───────┴───────┴──────┴──────┴──────┴────────┘
+
+GANTT CHART:
+┌──────┬──────┬──────┬──────┬──────┐
+│  P1  │  P2  │  P5  │  P4  │  P3  │
+└──────┴──────┴──────┴──────┴──────┘
+0      5      8     10     16     24
+
+  Average Waiting Time    : 5.80
+  Average Turnaround Time : 10.60
+  Average Response Time   : 5.80
+  CPU Utilization         : 100.00%
+  Throughput              : 0.2083 processes/unit time
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+══ PRIORITY SCHEDULING (PREEMPTIVE) ══
+┌────────┬──────────────┬───────┬───────┬──────┬──────┬──────┬────────┐
+│ PID    │ NAME         │ START │ BURST │ DONE │ WAIT │ TAT  │ RESP   │
+├────────┼──────────────┼───────┼───────┼──────┼──────┼──────┼────────┤
+│ P1     │ Editor       │     0 │     5 │   10 │    5 │   10 │      0 │
+│ P2     │ Browser      │     1 │     3 │    4 │    0 │    3 │      0 │
+│ P3     │ Compiler     │    16 │     8 │   24 │   14 │   22 │     14 │
+│ P4     │ Music        │    10 │     6 │   16 │    7 │   13 │      7 │
+│ P5     │ Terminal     │     4 │     2 │    6 │    0 │    2 │      0 │
+└────────┴──────────────┴───────┴───────┴──────┴──────┴──────┴────────┘
+
+GANTT CHART:
+┌──────┬──────┬──────┬──────┬──────┬──────┐
+│  P1  │  P2  │  P5  │  P1  │  P4  │  P3  │
+└──────┴──────┴──────┴──────┴──────┴──────┘
+0      1      4      6     10     16     24
+
+  Average Waiting Time    : 5.20
+  Average Turnaround Time : 10.00
+  Average Response Time   : 4.20
+  CPU Utilization         : 100.00%
+  Throughput              : 0.2083 processes/unit time
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): Enter Round Robin quantum [2]: 
+ALGORITHM COMPARISON (Round Robin quantum = 2)
+┌────────────────────────┬──────────┬──────────┬──────────┬──────────┬────────────┐
+│ ALGORITHM              │ AVG WAIT │ AVG TAT  │ AVG RESP │ CPU UTIL │ THROUGHPUT │
+├────────────────────────┼──────────┼──────────┼──────────┼──────────┼────────────┤
+│ FCFS                   │     8.20 │    13.00 │     8.20 │  100.00% │     0.2083 │
+│ SJF (Non-preempt)      │     5.60 │    10.40 │     5.60 │  100.00% │     0.2083 │
+│ SRTF (Preempt)         │     5.20 │    10.00 │     4.20 │  100.00% │     0.2083 │
+│ Priority (Non-preempt) │     5.80 │    10.60 │     5.80 │  100.00% │     0.2083 │
+│ Priority (Preempt)     │     5.20 │    10.00 │     4.20 │  100.00% │     0.2083 │
+│ Round Robin (q=2)      │    10.60 │    15.40 │     2.80 │  100.00% │     0.2083 │
+└────────────────────────┴──────────┴──────────┴──────────┴──────────┴────────────┘
+  Best Avg Waiting Time    : SRTF (Preempt) (5.20)
+  Best Avg Turnaround Time : SRTF (Preempt) (10.00)
+  Best Avg Response Time   : Round Robin (q=2) (2.80)
+
+  AVG WAITING TIME (lower is better)
+  FCFS                   │ ██████████████████████░░░░░░ │ 8.20
+  SJF (Non-preempt)      │ ███████████████░░░░░░░░░░░░░ │ 5.60
+  SRTF (Preempt)         │ ██████████████░░░░░░░░░░░░░░ │ 5.20
+  Priority (Non-preempt) │ ███████████████░░░░░░░░░░░░░ │ 5.80
+  Priority (Preempt)     │ ██████████████░░░░░░░░░░░░░░ │ 5.20
+  Round Robin (q=2)      │ ████████████████████████████ │ 10.60
+
+  AVG TURNAROUND TIME (lower is better)
+  FCFS                   │ ████████████████████████░░░░ │ 13.00
+  SJF (Non-preempt)      │ ███████████████████░░░░░░░░░ │ 10.40
+  SRTF (Preempt)         │ ██████████████████░░░░░░░░░░ │ 10.00
+  Priority (Non-preempt) │ ███████████████████░░░░░░░░░ │ 10.60
+  Priority (Preempt)     │ ██████████████████░░░░░░░░░░ │ 10.00
+  Round Robin (q=2)      │ ████████████████████████████ │ 15.40
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+DATA STRUCTURES & TIME/SPACE COMPLEXITY SUMMARY
+┌─────────────────────┬──────────────────────────────┬───────────────┬────────────┐
+│ DATA STRUCTURE      │ USED FOR                     │ TIME          │ SPACE      │
+├─────────────────────┼──────────────────────────────┼───────────────┼────────────┤
+│ ArrayList           │ Process storage & display    │ O(1) append   │ O(n)       │
+│ Linear Search       │ PID search baseline          │ O(n)          │ O(1)       │
+│ ProcessBST (Custom) │ PID lookup & in-order view   │ O(log n) avg  │ O(n)       │
+│ Merge Sort (Manual) │ Sort by Arrival/Burst/Prio   │ O(n log n)    │ O(n)       │
+│ Bubble Sort         │ Sort comparison baseline     │ O(n^2)        │ O(1)       │
+│ UndoStack (Custom)  │ LIFO Undo history snapshots  │ O(n) snapshot │ O(k*n)     │
+│ Queue (ArrayDeque)  │ FCFS FIFO ready queue        │ O(1) op       │ O(n)       │
+│ PriorityQueue (Heap) │ SJF, SRTF & Priority queues  │ O(log n) op   │ O(n)       │
+│ CircularQueue       │ Round Robin ring buffer      │ O(1) op       │ O(n)       │
+└─────────────────────┴──────────────────────────────┴───────────────┴────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+CSV Storage:  1. Save processes   2. Load processes
+Select option (1-2): Enter filename [processes.csv]: Saved 5 processes to C:\Users\morev\CPU_Process_Scheduler\test_procs.csv
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 2 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
+CSV Storage:  1. Save processes   2. Load processes
+Select option (1-2): Enter filename [processes.csv]: Loaded 5 processes from test_procs.csv
+┌────────┬────────────────┬──────────┬──────────┬──────────┐
+│ PID    │ NAME           │ ARRIVAL  │ BURST    │ PRIORITY │
+├────────┼────────────────┼──────────┼──────────┼──────────┤
+│ P1     │ Editor         │        0 │        5 │        2 │
+│ P2     │ Browser        │        1 │        3 │        1 │
+│ P3     │ Compiler       │        2 │        8 │        4 │
+│ P4     │ Music          │        3 │        6 │        3 │
+│ P5     │ Terminal       │        4 │        2 │        1 │
+└────────┴────────────────┴──────────┴──────────┴──────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│            CPU PROCESS SCHEDULER  (CONSOLE CLI)             │
+│          Data Structures & OS Scheduling Practical          │
+├─────────────────────────────────────────────────────────────┤
+│  PROCESS MANAGEMENT  (Loaded: 5   | Undo stack: 3 )        │
+│   1. Add Process               2. Display All Processes     │
+│   3. Update Process            4. Delete Process            │
+│   5. Search (Linear vs BST)    6. Sort (Merge vs Bubble)    │
+│   7. Undo Last Action          8. Save / Load CSV           │
+│   9. Reset Sample Processes                                 │
+├─────────────────────────────────────────────────────────────┤
+│  CPU SCHEDULING ALGORITHMS                                  │
+│  10. FCFS (FIFO Queue)        11. SJF (Non-preemptive)      │
+│  12. SRTF (Preemptive)        13. Priority (Non-preemptive) │
+│  14. Priority (Preemptive)    15. Round Robin (CircularQ)   │
+│  16. Compare All Algorithms (Table + Winner + Bar Chart)    │
+├─────────────────────────────────────────────────────────────┤
+│  UTILITIES                                                  │
+│  17. Ready-Queue Trace: OFF   18. ANSI Colors: OFF          │
+│  19. Data Structures & Big-O Complexity Summary             │
+│   0. Exit                                                   │
+└─────────────────────────────────────────────────────────────┘
+Enter choice (0-19): 
 Thank you for using CPU Process Scheduler.
 
